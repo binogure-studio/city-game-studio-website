@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "Franchises, a Rebuilt ModMaker and Native Apple Silicon",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576529",
+      "date": 1796364042,
+      "image": "https://clan.akamai.steamstatic.com/images/31019566/b39726269e104f2fab652bcbdb889dc75fa97d5b.gif",
+      "excerpt": "Hey everyone! This is a big one. I'll admit that up until now, I'd mostly been focused on adding new features and fixing the game's bugs, while keeping an eye on performance. And…"
+    },
+    {
       "title": "Patch v1.29.0-rc9 & 10",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567072",
       "date": 1796191218,
@@ -13,13 +20,6 @@
       "date": 1795802449,
       "image": "https://clan.akamai.steamstatic.com/images/31019566/b39726269e104f2fab652bcbdb889dc75fa97d5b.gif",
       "excerpt": "Hi everyone! I hope you're doing well! I've been pretty productive: I actually worked a ton on the mod maker last week, and this week I made quite a few small changes to make the…"
-    },
-    {
-      "title": "BE A HERO, One game at a time!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852985231",
-      "date": 1795694572,
-      "image": "https://clan.akamai.steamstatic.com/images/31019566/8007f0754481e0cdd124fdf66d0d6e65d64c5e90.png",
-      "excerpt": "Hello everyone! From today until December 4, City Game Studio is part of BE A HERO, the Steam event of the Comic Con Stuttgart Gaming Zone. Fun fact: CGS was a Comic-Con official…"
     }
   ]
 }
