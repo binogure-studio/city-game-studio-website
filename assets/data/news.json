@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "Quick Fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567582384",
+      "date": 1796492015,
+      "image": null,
+      "excerpt": "Hey folks ! So I've release the v1.29.0 yesterday but there's a couple of bugs that I have to fix right away ! So here we go, remaking a game can lead to a crash. A violent one, so…"
+    },
+    {
       "title": "Franchises, a Rebuilt ModMaker and Native Apple Silicon",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576529",
       "date": 1796364042,
@@ -13,13 +20,6 @@
       "date": 1796191218,
       "image": "https://clan.akamai.steamstatic.com/images/31019566/e637f24396804f9753e2716cac2e5175ddb871e4.png",
       "excerpt": "Default version of the game, we want to make sure to have a chance to discover bugs and adjust the balancing, to give you the best game experience possible. Access the Unstable…"
-    },
-    {
-      "title": "The Home Stretch Before the Big Update",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852990733",
-      "date": 1795802449,
-      "image": "https://clan.akamai.steamstatic.com/images/31019566/b39726269e104f2fab652bcbdb889dc75fa97d5b.gif",
-      "excerpt": "Hi everyone! I hope you're doing well! I've been pretty productive: I actually worked a ton on the mod maker last week, and this week I made quite a few small changes to make the…"
     }
   ]
 }
