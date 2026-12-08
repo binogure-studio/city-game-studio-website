@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "Tiny Hotfix",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567589950",
+      "date": 1796704564,
+      "image": null,
+      "excerpt": "Hey folks! Yesterday's patch introduced a naughty bug with the CheckButtons. It was caused by a missing margin: the CheckButton's icon was still there, but it was really, really…"
+    },
+    {
       "title": "v1.29.2: A Pile of Fixes",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587207",
       "date": 1796646285,
@@ -13,13 +20,6 @@
       "date": 1796492015,
       "image": null,
       "excerpt": "Hey folks ! So I've release the v1.29.0 yesterday but there's a couple of bugs that I have to fix right away ! So here we go, remaking a game can lead to a crash. A violent one, so…"
-    },
-    {
-      "title": "Franchises, a Rebuilt ModMaker and Native Apple Silicon",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576529",
-      "date": 1796364042,
-      "image": "https://clan.akamai.steamstatic.com/images/31019566/b39726269e104f2fab652bcbdb889dc75fa97d5b.gif",
-      "excerpt": "Hey everyone! This is a big one. I'll admit that up until now, I'd mostly been focused on adding new features and fixing the game's bugs, while keeping an eye on performance. And…"
     }
   ]
 }
