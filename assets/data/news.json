@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "title": "v1.29.2: A Pile of Fixes",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587207",
+      "date": 1796646285,
+      "image": "https://clan.akamai.steamstatic.com/images/31019566/7b3740bcd1327354213d6f90d4903287d5aaca3e.png",
+      "excerpt": "Hey everyone! Another update, I know, sorry for all these changes. There's no new content in this one, but a ton of fixes. First off, competitors no longer buy each other out when…"
+    },
+    {
       "title": "Quick Fixes",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567582384",
       "date": 1796492015,
@@ -13,13 +20,6 @@
       "date": 1796364042,
       "image": "https://clan.akamai.steamstatic.com/images/31019566/b39726269e104f2fab652bcbdb889dc75fa97d5b.gif",
       "excerpt": "Hey everyone! This is a big one. I'll admit that up until now, I'd mostly been focused on adding new features and fixing the game's bugs, while keeping an eye on performance. And…"
-    },
-    {
-      "title": "Patch v1.29.0-rc9 & 10",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567072",
-      "date": 1796191218,
-      "image": "https://clan.akamai.steamstatic.com/images/31019566/e637f24396804f9753e2716cac2e5175ddb871e4.png",
-      "excerpt": "Default version of the game, we want to make sure to have a chance to discover bugs and adjust the balancing, to give you the best game experience possible. Access the Unstable…"
     }
   ]
 }
